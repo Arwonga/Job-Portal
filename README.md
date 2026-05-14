@@ -30,5 +30,5 @@ Want to run this project locally? Follow these steps:
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/JobPortal.git](https://github.com/Arwonga/JobPortal.git)
+   git clone [https://github.com/YOUR_USERNAME/JobPortal.git](https://github.com/Arwonga/Job-Portal.git)
    cd JobPortal
